@@ -46,8 +46,8 @@ return {
       -- Default was 1.5MB/1000 chars -- raised to handle normal large files
       -- without freezing on truly huge ones
       bigfile = {
-        size = 1024 * 1024 * 5,     -- 5MB
-        line_length = 5000,          -- catches minified files but not normal JSON
+        size = 1024 * 1024 * 5, -- 5MB
+        line_length = 5000, -- catches minified files but not normal JSON
       },
       -- Floating terminal by default
       terminal = {
@@ -77,6 +77,9 @@ return {
         sources = {
           -- Show hidden files in file picker
           files = {
+            hidden = true,
+          },
+          grep = {
             hidden = true,
           },
           -- <leader>sd: workspace diagnostics
