@@ -1,6 +1,6 @@
-go latest
+go 1.26
 node lts
-python latest
-ruby latest
-bun latest
-uv latest
+python 3.14
+ruby 3.3
+bun 1.3
+uv 0.11
