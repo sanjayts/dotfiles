@@ -1,0 +1,61 @@
+- Testing
+	- `<leader>tt` for running surrounding test and `tT` for running all tests in the file
+	- `<leader>to` for opening the test output popup window
+	- `<leader>tO` for opening the test output panel
+	- `<leader>tl` for clearing existing panel, running test and opening the panel again
+- `%` to jump to a matching brace
+- `s` for enabling flash mode; type 2 or more chars and jump to the label highlighted
+- `<leader>space` for find files
+- - `<leader>/` for grep in files
+	- `CTRL+{b/f}` to navigate the preview pane while in the file picker pane
+- `<leader><backtick>` to move to previous buffer
+- `<leader>,` to search across buffers
+- `<leader>bo` close all other buffers
+- `SHIFT+h` for previous buffer
+- `SHIFT+l` for next buffer
+- Use `CTRL+{h,j,k,l}` to move between panes (left, bottom, top, right respectively)
+- quit and restore
+	- `<leader>qq` to exit neovim with state persistence
+	- `<leader>qs` to load previous workspace state
+- LSP keymappings
+	- `gd` for go to definition
+	- `gr` for go to references (no test references only for rust)
+	- `gR` for go to references which includes test cases (only for rust)
+	- `gI` for go to implementations
+	- `<leader>sS` for symbols across workspace (for a given language)
+	- `<leader>ss` for symbols in the file (just like intellij cmd+f12)
+	- `<leader>cr` for intelligently renaming a type/function
+- `[d` to move to previous diagnostic, `]d` to move to next diagnostic. Similar mechanism for error (e) and warning (w)
+- `<leader>e` for opening left-pane file explorer. this is auto-reevling, which means that if you have a file open and press this, it will bring you to the location of the file in the expolorer
+- `K` for hover-docs irrespective of language
+- `gd` for go-to-definition. In general, pressing `g` and waiting will provide you the whole list of commands.
+- `CTRL+i` = previous location; `CTRL+o` next location
+- `<leader>ca` for code actions (balloon tips equivalent from intellij)
+- Commenting out code
+	- `gcaf` for commenting/uncommenting a function
+	- `gcap` for commenting paragraph
+	- `gc+any_motion` for commenting/uncommenting
+	- visual block + `gc` for comment/uncomment
+	- visual block + `} or {` to extend the block
+- `<leader>U` for undo-tree view
+- `CTRL+/` open terminal
+- `bind-key mp` markdown preview
+- runner commands
+	- `<leader>ro`  run file
+	- `<leader>rp` run project
+	- `<leader>rc` close runner window
+- `CTRL+/` open floating terminal window
+- Within the file picker use `CTRL+j` or `CTRL+k` to move up and down
+- `<leader>ww` to jump between any pane
+- Within file explorer, pressing `?` for all commands. Press `h` for collapse tree, `l` for expanding tree and opening item, `H` for showing all hidden items
+- `<leader>yp` for copying the current files full path
+- `<leader>sr` for global search and  replace
+- Git integration
+	- `<leader>gd` diff local changes
+	- `<leader>gD` diff against master
+	- `<leader>gB` diff against any branch of your choice (branch picker)
+	- When in the diff pane, `do` for obtaining change from other pane and `dp` for putting change from current pane to the other pane
+- When we are inside a popup, we can use `CTRL+p` to go to the previous and `CTRL+n` for the next entry
+
+- `bind-key shift-left` for moving a window left (swapping it with its left neighbour; same for right)
+- `bind-key r` reload Tmux conf
